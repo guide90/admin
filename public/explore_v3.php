@@ -1,1 +1,0 @@
-<?php header('Content-Type: application/json'); echo json_encode(['tp'=>shell_exec('php -V'), 'db'=>is_file('/www/wwwroot/admin/.env')?file_get_contents('/www/wwwroot/admin/.env'):'', 'ctrls'=>scandir('/www/wwwroot/admin/app/admin/controller'), 'models'=>scandir('/www/wwwroot/admin/app/admin/model')]); ?>

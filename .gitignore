@@ -1,5 +1,13 @@
 /.idea
 /.vscode
 /vendor
+/runtime/
+/public/upload/
+/public/c.txt
+/public/m.txt
+/public/dump_code.php
+/public/explore_v3.php
+/ls_crm.txt
+/新建文本
 *.log
 .env

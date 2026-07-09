@@ -1,4 +1,0 @@
-<?php
-//000000000000
- exit();?>
-a:36:{s:2:"id";s:3:"int";s:4:"name";s:6:"string";s:6:"xsname";s:6:"string";s:5:"field";s:6:"string";s:4:"type";s:6:"string";s:4:"rule";s:6:"string";s:3:"msg";s:6:"string";s:4:"lang";s:6:"string";s:7:"is_null";s:3:"int";s:11:"create_time";s:3:"int";s:11:"update_time";s:3:"int";s:8:"formtype";s:6:"string";s:5:"table";s:6:"string";s:4:"show";s:3:"int";s:4:"edit";s:3:"int";s:6:"search";s:3:"int";s:5:"total";s:3:"int";s:6:"export";s:3:"int";s:4:"sort";s:3:"int";s:6:"option";s:6:"string";s:10:"join_table";s:6:"string";s:7:"default";s:6:"string";s:11:"foreign_key";s:6:"string";s:8:"describe";s:6:"string";s:4:"href";s:6:"string";s:24:"relationship_primary_key";s:6:"string";s:6:"is_key";s:3:"int";s:5:"width";s:3:"int";s:8:"issystem";s:3:"int";s:13:"edit_readonly";s:3:"int";s:5:"jscol";s:6:"string";s:8:"addinput";s:6:"string";s:9:"editinput";s:6:"string";s:6:"status";s:6:"string";s:3:"_pk";s:2:"id";s:8:"_autoinc";s:2:"id";}
