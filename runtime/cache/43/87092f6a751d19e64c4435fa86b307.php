@@ -1,0 +1,4 @@
+<?php
+//000000000000
+ exit();?>
+a:30:{s:2:"id";s:3:"int";s:4:"name";s:6:"string";s:7:"contact";s:6:"string";s:5:"phone";s:6:"string";s:5:"email";s:6:"string";s:15:"last_up_records";s:6:"string";s:12:"last_up_time";s:3:"int";s:9:"next_time";s:3:"int";s:6:"remark";s:6:"string";s:6:"wechat";s:6:"string";s:7:"at_user";s:6:"string";s:11:"create_time";s:3:"int";s:11:"update_time";s:3:"int";s:13:"head_admin_id";s:3:"int";s:7:"pr_user";s:6:"string";s:11:"pr_user_bef";s:6:"string";s:10:"to_kh_time";s:3:"int";s:10:"to_gh_time";s:3:"int";s:9:"kh_hangye";s:6:"string";s:7:"kh_rank";s:6:"string";s:9:"kh_status";s:6:"string";s:6:"status";s:3:"int";s:9:"issuccess";s:3:"int";s:12:"success_time";s:3:"int";s:6:"source";s:6:"string";s:4:"area";s:6:"string";s:7:"address";s:6:"string";s:15:"share_admin_ids";s:6:"string";s:3:"_pk";s:2:"id";s:8:"_autoinc";s:2:"id";}

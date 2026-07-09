@@ -1,0 +1,14 @@
+
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <blockquote class="layui-elem-quote">
+            {:fy('Support menu switching, open the access status will be synchronized to the official account, if you edit the menu, please re-open it to synchronize to the official account')}
+        </blockquote>
+        <table id="currentTable" class="layui-table layui-hide"
+               data-auth-add="{:auth('plugins/wechat/admin/menu/add')}"
+               data-auth-edit="{:auth('plugins/wechat/admin/menu/edit')}"
+               data-auth-delete="{:auth('plugins/wechat/admin/menu/delete')}"
+               lay-filter="currentTable">
+        </table>
+    </div>
+</div>

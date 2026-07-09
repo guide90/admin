@@ -1,0 +1,12 @@
+<div class="layuimini-container">
+    <form id="app-form" class="layui-form layuimini-form">
+        {$fields_str|raw}
+        <div class="hr-line"></div>
+        <div class="layui-form-item text-center">
+            <button type="submit" class="layui-btn layui-btn-normal layui-btn-sm" lay-submit>{:fy('Confirm')}</button>
+            <button type="reset" class="layui-btn layui-btn-primary layui-btn-sm">{:fy('Reset')}</button>
+            <a class="layui-btn layui-btn-primary layui-btn-sm" data-open="crm.record/dialogue?id={$id}" data-title="{:fy('Write follow-up')}" data-full="true"><i class="fa fa-plus "></i> 写跟进</a>
+        </div>
+
+    </form>
+</div>

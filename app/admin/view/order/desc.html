@@ -1,0 +1,44 @@
+<div class="layuimini-container">
+    <form class="layui-form layui-form-pane form-readonly">
+
+        <div class="layui-form-item">
+            <label class="layui-form-label">{:fy('Client mobile number')}</label>
+            <div class="layui-input-block">
+                <input type="text" id="cphone" name="cphone" lay-verify="required" placeholder="{:fy('Please enter')}{:fy('Client mobile number')}" class="layui-input" value="{$result.cphone}" readonly>
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">{:fy('Order number')}</label>
+            <div class="layui-input-block">
+                <input type="text" id="orderno" name="orderno" lay-verify="required|orderno_unqiue"  placeholder="{:fy('Please enter')}{:fy('Order number')}" class="layui-input" value="{$result.orderno}" readonly>
+            </div>
+        </div>
+    
+        <div class="layui-form-item">
+            <label class="layui-form-label">{:fy('Client Principal')}</label>
+            <div class="layui-input-block">
+                <input type="text" readonly id="pr_user" name="pr_user" lay-verify="required" value="{$result.pr_user}" class="layui-input">
+            </div>
+        </div>
+
+        <div class="layui-form-item">
+            <label class="layui-form-label">{:fy('amount')}</label>
+            <div class="layui-input-block">
+                <input type="text" id="money" name="money"  placeholder="{:fy('Please enter')}金额" class="layui-input" value="{$result.money}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">快递单号</label>
+            <div class="layui-input-block">
+                <input type="text" id="freight" name="freight"  placeholder="{:fy('Please enter')}{:fy('Freight')}" class="layui-input" value="{$result.freight}">
+            </div>
+        </div>
+        {$fields_str|raw}
+        <div class="layui-form-item">
+            <label class="layui-form-label">产品说明</label>
+            <div class="layui-input-block">
+                <textarea placeholder="{:fy('Please enter')}备注信息" class="layui-textarea" name="remark">{$result.remark}</textarea>
+            </div>
+        </div>
+    </form>
+</div>

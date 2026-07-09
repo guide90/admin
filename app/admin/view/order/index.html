@@ -1,0 +1,17 @@
+<div class="layuimini-container">
+    <div class="layuimini-main">
+        <table id="currentTable" class="layui-table layui-hide"
+               data-auth-add="{:auth('order/add')}"
+               data-auth-addOrder="{:auth('order/add')}"
+               data-auth-edit="{:auth('order/edit')}"
+               data-auth-delete="{:auth('Order/del')}"
+               data-auth-import="{:auth('order/import')}"
+               data-auth-export="{:auth('order/export')}"
+               data-auth-fields="{:auth('crm.order.fields/index')}"
+               data-auth-desc="{:auth('order/desc')}"
+               data-auth-alter_pr_user="{:auth('order/alter_pr_user')}"
+               data-auth-editAudit="{:auth('Order/editAudit')}"
+               lay-filter="currentTable">
+        </table>
+    </div>
+</div>

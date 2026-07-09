@@ -1,0 +1,173 @@
+<div class="layuimini-container">
+    <form id="app-form" class="layui-form layuimini-form">
+        
+        <div class="layui-form-item">
+            <label class="layui-form-label">客户ID</label>
+            <div class="layui-input-block">
+                <input type="text" name="customer_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}客户ID" value="{$row.customer_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">商机ID</label>
+            <div class="layui-input-block">
+                <input type="text" name="business_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}商机ID" value="{$row.business_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">客户签约人（联系人ID）</label>
+            <div class="layui-input-block">
+                <input type="text" name="contacts_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}客户签约人（联系人ID）" value="{$row.contacts_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">来源ID</label>
+            <div class="layui-input-block">
+                <input type="text" name="source_id" class="layui-input"  placeholder="{:fy('Please enter')}来源ID" value="{$row.source_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">合同名称</label>
+            <div class="layui-input-block">
+                <input type="text" name="name" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}合同名称" value="{$row.name|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">合同编号</label>
+            <div class="layui-input-block">
+                <input type="text" name="number" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}合同编号" value="{$row.number|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">下单时间</label>
+            <div class="layui-input-block">
+                <input type="text" name="order_time" class="layui-input"  placeholder="{:fy('Please enter')}下单时间" value="{$row.order_time|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">合同金额</label>
+            <div class="layui-input-block">
+                <input type="text" name="money" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}合同金额" value="{$row.money|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">产品总金额</label>
+            <div class="layui-input-block">
+                <input type="text" name="total_price" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}产品总金额" value="{$row.total_price|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">已收到款项</label>
+            <div class="layui-input-block">
+                <input type="text" name="return_money" class="layui-input"  placeholder="{:fy('Please enter')}已收到款项" value="{$row.return_money|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">整单折扣</label>
+            <div class="layui-input-block">
+                <input type="text" name="discount_rate" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}整单折扣" value="{$row.discount_rate|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">0待审核、1审核中、2审核通过、3审核未通过</label>
+            <div class="layui-input-block">
+                <input type="text" name="check_status" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}0待审核、1审核中、2审核通过、3审核未通过" value="{$row.check_status|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">审核流程ID</label>
+            <div class="layui-input-block">
+                <input type="text" name="flow_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}审核流程ID" value="{$row.flow_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">审核步骤ID</label>
+            <div class="layui-input-block">
+                <input type="text" name="step_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}审核步骤ID" value="{$row.step_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">已经审批人IDs</label>
+            <div class="layui-input-block">
+                <input type="text" name="check_admin_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}已经审批人IDs" value="{$row.check_admin_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">当前需要审批的人</label>
+            <div class="layui-input-block">
+                <input type="text" name="flow_admin_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}当前需要审批的人" value="{$row.flow_admin_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">开始时间</label>
+            <div class="layui-input-block">
+                <input type="text" name="start_time" class="layui-input"  placeholder="{:fy('Please enter')}开始时间" value="{$row.start_time|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">结束时间</label>
+            <div class="layui-input-block">
+                <input type="text" name="end_time" class="layui-input"  placeholder="{:fy('Please enter')}结束时间" value="{$row.end_time|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">公司签约人</label>
+            <div class="layui-input-block">
+                <input type="text" name="order_admin_id" class="layui-input"  placeholder="{:fy('Please enter')}公司签约人" value="{$row.order_admin_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item layui-form-text">
+            <label class="layui-form-label">{:fy('Remark')}</label>
+            <div class="layui-input-block">
+                <textarea name="remark" class="layui-textarea"  placeholder="{:fy('Please enter')}备注">{$row.remark|raw|default=''}</textarea>
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">创建人ID</label>
+            <div class="layui-input-block">
+                <input type="text" name="create_user_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}创建人ID" value="{$row.create_user_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">负责人ID</label>
+            <div class="layui-input-block">
+                <input type="text" name="owner_user_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}负责人ID" value="{$row.owner_user_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">只读权限</label>
+            <div class="layui-input-block">
+                <input type="text" name="ro_user_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}只读权限" value="{$row.ro_user_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">读写权限</label>
+            <div class="layui-input-block">
+                <input type="text" name="rw_user_id" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}读写权限" value="{$row.rw_user_id|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">{:fy('Next contact time')}</label>
+            <div class="layui-input-block">
+                <input type="text" name="next_time" class="layui-input" lay-verify="required" placeholder="{:fy('Please enter')}{:fy('Next contact time')}" value="{$row.next_time|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">0合同过期未处理1已续签2不再合作</label>
+            <div class="layui-input-block">
+                <input type="text" name="expire_handle" class="layui-input"  placeholder="{:fy('Please enter')}0合同过期未处理1已续签2不再合作" value="{$row.expire_handle|default=''}">
+            </div>
+        </div>
+        <div class="layui-form-item">
+            <label class="layui-form-label">已开票金额</label>
+            <div class="layui-input-block">
+                <input type="text" name="invoice_money" class="layui-input"  placeholder="{:fy('Please enter')}已开票金额" value="{$row.invoice_money|default=''}">
+            </div>
+        </div>
+        <div class="hr-line"></div>
+        <div class="layui-form-item text-center">
+            <button type="submit" class="layui-btn layui-btn-normal layui-btn-sm" lay-submit>{:fy('Confirm')}</button>
+            <button type="reset" class="layui-btn layui-btn-primary layui-btn-sm">{:fy('Reset')}</button>
+        </div>
+
+    </form>
+</div>

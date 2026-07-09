@@ -1,0 +1,4 @@
+<?php
+//000000000000
+ exit();?>
+a:21:{s:2:"id";s:3:"int";s:11:"customer_id";s:3:"int";s:13:"head_admin_id";s:3:"int";s:7:"pr_user";s:6:"string";s:7:"orderno";s:6:"string";s:6:"cphone";s:6:"string";s:5:"cname";s:6:"string";s:5:"money";s:5:"float";s:7:"freight";s:5:"float";s:6:"status";s:3:"int";s:14:"audit_feedback";s:6:"string";s:11:"create_time";s:3:"int";s:11:"update_time";s:3:"int";s:6:"remark";s:6:"string";s:7:"ticheng";s:5:"float";s:7:"tudo_id";s:3:"int";s:16:"dingdanpingzheng";s:6:"string";s:9:"expressNo";s:6:"string";s:13:"expressstatus";s:6:"string";s:3:"_pk";s:2:"id";s:8:"_autoinc";s:2:"id";}
